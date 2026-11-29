@@ -4,12 +4,19 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-11-28T15:48:54.119Z",
+  "fetchedAt": "2026-11-29T15:51:42.711Z",
   "window": {
-    "from": "2026-10-30",
-    "to": "2026-11-28"
+    "from": "2026-10-31",
+    "to": "2026-11-29"
   },
   "items": [
+    {
+      "id": "945405",
+      "title": "Acuerdo de la Junta de Gobierno Local de 26 de noviembre de 2026 por el que se convocan las subvenciones para la concesión de ayudas para material escolar destinadas a alumnado de 2º ciclo de educación infantil. Curso 2026/2027.",
+      "agency": "LOCAL · AMES · AYUNTAMIENTO DE AMES",
+      "registeredAt": "2026-11-29",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945405"
+    },
     {
       "id": "945403",
       "title": "Convocatoria de plazas de movilidad y ayudas económicas para estudiantes de la Universidad de Murcia en el marco del Programa Erasmus+ Estudios para el curso 2027/2028.",
@@ -352,13 +359,6 @@
       "agency": "LOCAL · CUNTIS · AYUNTAMIENTO DE CUNTIS",
       "registeredAt": "2026-11-26",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945041"
-    },
-    {
-      "id": "945034",
-      "title": "El objetivo de la ayuda Carnet Jove de Còmic es fomentar y promover el acceso profesional de los jóvenes dibujantes y guionistas de viñetas.",
-      "agency": "AUTONOMICA · CATALUÑA · AGÈNCIA CATALANA DE LA JOVENTUT",
-      "registeredAt": "2026-11-26",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945034"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
