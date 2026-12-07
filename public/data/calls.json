@@ -4,12 +4,82 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-06T15:57:04.238Z",
+  "fetchedAt": "2026-12-07T20:11:34.630Z",
   "window": {
-    "from": "2026-11-07",
-    "to": "2026-12-06"
+    "from": "2026-11-08",
+    "to": "2026-12-07"
   },
   "items": [
+    {
+      "id": "947221",
+      "title": "SUBVENCIONES DIRECTAS PARA LA ADQUISICIÓN DE MATERIAL Y EQUIPAMIENTO ESCOLAR",
+      "agency": "LOCAL · ARUCAS · AYUNTAMIENTO DE ARUCAS",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947221"
+    },
+    {
+      "id": "947219",
+      "title": "Resolución de Alcaldía de fecha 7 de diciembre de 2026, por la que se convocan ayudas económicas por nacimiento o adopción,\ndestinadas a unidades familiares domiciliadas en el municipio de Forcall. Ejercicio Económico 2026",
+      "agency": "LOCAL · FORCALL · AYUNTAMIENTO DE FORCALL",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947219"
+    },
+    {
+      "id": "947199",
+      "title": "BASES REGULADORAS Y CONVOCATORIA DE CONCESIÓN DE AYUDAS ECONÓMICAS PARA SUFRAGAR GASTOS DE ESTUDIOS A LOS ESTUDIANTES DEL MUNICIPIO DE BOLULLA PARA LOS CURSOS 2025/2026 Y 2026/2027",
+      "agency": "LOCAL · BOLULLA · AYUNTAMIENTO DE BOLULLA",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947199"
+    },
+    {
+      "id": "947177",
+      "title": "CONVOCATORIA DE LAS SUBVENCIONES A CONCEDER POR EL AYUNTAMIENTO DE LLANES PARA ENTIDADES Y ACTIVIDADES DEPORTIVAS EN EL AÑO 2026",
+      "agency": "LOCAL · LLANES · AYUNTAMIENTO DE LLANES",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947177"
+    },
+    {
+      "id": "947162",
+      "title": "Subvenciones destinadas al pago de los tratamientos de estimulación e intervención temprana para promover el bienestar social de los/as niños/as de entre 6-18 años.",
+      "agency": "LOCAL · BERMEO · AYUNTAMIENTO DE BERMEO",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947162"
+    },
+    {
+      "id": "947146",
+      "title": "RESOLUCIÓN de 23 de noviembre de 2026, de asignación complementaria de la línea específica del Fondo de Cooperación Municipal para la lucha contra el despoblamiento de los municipios de la Comunitat Valenciana",
+      "agency": "AUTONOMICA · COMUNITAT VALENCIANA · SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947146"
+    },
+    {
+      "id": "947143",
+      "title": "Resol. 2026/1658, de 3 de diciembre del Concejal delegado de Comercio del Ayuntamiento de Jijona, por la que se aprueba la convocatoria del XX Concurso de Decoración Navideña 2026. Exp. 2026/1452",
+      "agency": "LOCAL · JIJONA/XIXONA · AYUNTAMIENTO DE JIJONA/XIXONA",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947143"
+    },
+    {
+      "id": "947141",
+      "title": "Resolución de la Vicerrectora de Investigación de la Universidad de Oviedo para la contratación de personal investigador y técnico de apoyo, según artículo 23.bis de la Ley 14/2011 de la Ciencia, la Tecnología y la Innovación (Noviembre Extra 6)",
+      "agency": "OTROS · UNIVERSIDAD DE OVIEDO",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947141"
+    },
+    {
+      "id": "947132",
+      "title": "CONVOCATORIA ANTICIPADA PEUS 2027 PRESTACIONES ECONÓMICAS DE URGENCIA SOCIAL AYUNTAMIENTO DE FOIOS",
+      "agency": "LOCAL · FOIOS · AYUNTAMIENTO DE FOIOS",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947132"
+    },
+    {
+      "id": "947118",
+      "title": "II CONCURSO FOTOGRÁFICO \"MALPICA, NATUREZA EN OLLADAS\"",
+      "agency": "LOCAL · MALPICA DE BERGANTIÑOS · AYUNTAMIENTO DE MALPICA DE BERGANTIÑOS",
+      "registeredAt": "2026-12-06",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947118"
+    },
     {
       "id": "947115",
       "title": "Convocatoria anual de subvenciones destinadas a financiar la estancia de vecinos y otros en residencias de la Tercer Edad radicadas en el municipio de El Burgo de Ebro.",
@@ -242,6 +312,20 @@
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946896"
     },
     {
+      "id": "946895",
+      "title": "Ajut extra obra castell de Vilamaniscle",
+      "agency": "LOCAL · DIPUTACIÓN PROV. DE GIRONA · DIPUTACIÓN PROVINCIAL DE GIRONA",
+      "registeredAt": "2026-12-04",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946895"
+    },
+    {
+      "id": "946894",
+      "title": "Ajut extra Sant Bartomeu de Pincaró",
+      "agency": "LOCAL · DIPUTACIÓN PROV. DE GIRONA · DIPUTACIÓN PROVINCIAL DE GIRONA",
+      "registeredAt": "2026-12-04",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946894"
+    },
+    {
       "id": "946889",
       "title": "Convocatoria de beca de colaboración para la creación, edición y difusión del material audiovisual y soporte a las actividades relacionadas de la Escuela Superior de Informática de Ciudad Real de la Universidad de Castilla-La Mancha. Curso Académico 26/27",
       "agency": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
@@ -275,90 +359,6 @@
       "agency": "LOCAL · DIPUTACIÓN PROV. DE LLEIDA · DIPUTACIÓN PROVINCIAL DE LLEIDA",
       "registeredAt": "2026-12-04",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946867"
-    },
-    {
-      "id": "946866",
-      "title": "INFORMACIÓ DE COMARQUES, SL. 1ª Trobada Empresarial sobre Innovació Digital a Guissona #LleidaDigital.",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE LLEIDA · DIPUTACIÓN PROVINCIAL DE LLEIDA",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946866"
-    },
-    {
-      "id": "946865",
-      "title": "COMPSAONLINE, SL. Innobal. 1a Jornada d`Innovació de Balagfuer i la Noguera.",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE LLEIDA · DIPUTACIÓN PROVINCIAL DE LLEIDA",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946865"
-    },
-    {
-      "id": "946864",
-      "title": "BASES DEL CONCURSO PARA LA ELECCIÓN DEL CARTEL DEL CARNAVAL DE CALAÑAS 2027",
-      "agency": "LOCAL · CALAÑAS · AYUNTAMIENTO DE CALAÑAS",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946864"
-    },
-    {
-      "id": "946863",
-      "title": "BASES DEL CONCURSO ESCOLAR Y LOCAL DE CUENTOS NAVIDEÑOS 2026",
-      "agency": "LOCAL · SANTOS DE MAIMONA, LOS · AYUNTAMIENTO DE SANTOS DE MAIMONA, LOS",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946863"
-    },
-    {
-      "id": "946861",
-      "title": "BASES PARA LA PARTICIPACION EN EL CONCURSO DE BELENES (PARTICULARES Y ESCOLARES) EN LAS FIESTAS NAVIDEÑAS DEL AÑO 2026",
-      "agency": "LOCAL · SANTOS DE MAIMONA, LOS · AYUNTAMIENTO DE SANTOS DE MAIMONA, LOS",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946861"
-    },
-    {
-      "id": "946859",
-      "title": "Convocatoria para la concesión de subvenciones para actuaciones a nivel de edificio, accesibilidad comunitaria y supresión del suministro de agua por aforo, en el marco del Plan deBarrios y Villas de Cataluña 2025-2029 (Líneas 4, 5 i 6). Año 2026.",
-      "agency": "LOCAL · MANRESA · AYUNTAMIENTO DE MANRESA",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946859"
-    },
-    {
-      "id": "946837",
-      "title": "SDF2026TF00032 Ayuda Emergencia Social 2026",
-      "agency": "AUTONOMICA · CANARIAS · CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-      "registeredAt": "2026-12-03",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946837"
-    },
-    {
-      "id": "946834",
-      "title": "SDF2026TF00119 Ayuda Emergencia Social 2026",
-      "agency": "AUTONOMICA · CANARIAS · CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS",
-      "registeredAt": "2026-12-03",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946834"
-    },
-    {
-      "id": "946826",
-      "title": "Bases y Convocatoria ayudas al fomento a la rehabilitación de viviendas de titularidad privada en el Municipio de La Aldea de San Nicolás, DENTRO DEL PROGRAMA PARA COMBATIR LA DESPOBLACIÓN EN EL MEDIO RURAL DEL PLAN DE VIVIENDA DE CANARIAS ANUALIDAD 2024",
-      "agency": "LOCAL · ALDEA DE SAN NICOLÁS, LA · AYUNTAMIENTO DE ALDEA DE SAN NICOLÁS, LA",
-      "registeredAt": "2026-12-03",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946826"
-    },
-    {
-      "id": "946820",
-      "title": "Premio por descubrimiento de restos fósiles de valor paleontológico en la finca La Rexidora (Ribadesella)",
-      "agency": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
-      "registeredAt": "2026-12-03",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946820"
-    },
-    {
-      "id": "946810",
-      "title": "Resolución de la Alcaldía núm. 3807/2026, de 03.12.2026, por la que se aprueban las bases de la convocatoria de ayudas a la reactivación económica del comercio y la hostelería del Ayuntamiento de Ames a través de los Bonos Consuma, campaña 2026/2027",
-      "agency": "LOCAL · AMES · AYUNTAMIENTO DE AMES",
-      "registeredAt": "2026-12-03",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946810"
-    },
-    {
-      "id": "946808",
-      "title": "APROBACIÓN BASES DE LA CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES A ASOCIACIONES E INSTITUCIONES SIN ÁNIMO DE LUCRO DE PUERTO LUMBRERAS. 2026",
-      "agency": "LOCAL · PUERTO LUMBRERAS · AYUNTAMIENTO DE PUERTO LUMBRERAS",
-      "registeredAt": "2026-12-03",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946808"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
