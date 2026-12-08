@@ -4,12 +4,40 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-07T20:11:34.630Z",
+  "fetchedAt": "2026-12-08T19:02:01.243Z",
   "window": {
-    "from": "2026-11-08",
-    "to": "2026-12-07"
+    "from": "2026-11-09",
+    "to": "2026-12-08"
   },
   "items": [
+    {
+      "id": "947248",
+      "title": "Convocatoria de ayudas de formación de profesorado universitario (FPU) para áreas con déficit estructural de personal acreditado, así como las correspondientes subvenciones para tasas académicas (FPU-CAIB 2027)",
+      "agency": "AUTONOMICA · ILLES BALEARS · DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+      "registeredAt": "2026-12-08",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947248"
+    },
+    {
+      "id": "947247",
+      "title": "Convocatoria de ayudas de formación de profesorado universitario para áreas con déficit estructural de personal acreditado de medicina y enfermería (FPU-MEIN-CAIB 2027), así como las correspondientes subvenciones para tasas académicas",
+      "agency": "AUTONOMICA · ILLES BALEARS · DIRECCIÓN GENERAL DE UNIVERSIDADES, INVESTIGACIÓN Y ENSEÑANZAS ARTÍSTICAS SUPERIORES",
+      "registeredAt": "2026-12-08",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947247"
+    },
+    {
+      "id": "947239",
+      "title": "SELECCIÓN DE PARTICIPANTES PARA PROGRAMAS INTENSIVOS COMBINADOS (BLENDED INTENSIVE PROGRAMMES/BIPS) EN OTRAS INSTITUCIONES SOCIAS DURANTE 2027 A TRAVÉS DEL PROGRAMA DE MOVILIDAD ERASMUS+ DE LA UNIVERSIDAD DE ALICANTE",
+      "agency": "OTROS · UNIVERSIDAD DE ALICANTE",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947239"
+    },
+    {
+      "id": "947238",
+      "title": "VI CONVOCATORIA DE POESÍA DE LA PLATAFORMA INTERACTUA - UNIVERSIDAD DE ALICANTE",
+      "agency": "OTROS · UNIVERSIDAD DE ALICANTE",
+      "registeredAt": "2026-12-07",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947238"
+    },
     {
       "id": "947221",
       "title": "SUBVENCIONES DIRECTAS PARA LA ADQUISICIÓN DE MATERIAL Y EQUIPAMIENTO ESCOLAR",
@@ -331,34 +359,6 @@
       "agency": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
       "registeredAt": "2026-12-04",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946889"
-    },
-    {
-      "id": "946883",
-      "title": "Convocatoria de subvención para el concurso para la elección del cartel del Carnaval 2027 de Santa Cristina d’Aro",
-      "agency": "LOCAL · SANTA CRISTINA D'ARO · AYUNTAMIENTO DE SANTA CRISTINA D'ARO",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946883"
-    },
-    {
-      "id": "946880",
-      "title": "Resolución de 3 de diciembre de 2026. VI Edición del Certamen de Fotografía Villa de Vallecas 2027.",
-      "agency": "LOCAL · MADRID · DISTRITO DE VILLA DE VALLECAS",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946880"
-    },
-    {
-      "id": "946869",
-      "title": "BASES DEL CONCURSO ESCOLAR DE POSTALES NAVIDEÑAS 2026",
-      "agency": "LOCAL · SANTOS DE MAIMONA, LOS · AYUNTAMIENTO DE SANTOS DE MAIMONA, LOS",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946869"
-    },
-    {
-      "id": "946867",
-      "title": "TALLERS CORBINS, SL. Edició catàlegs comercials multilingües per ala promoció nacional i internacional dels nostres productes.",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE LLEIDA · DIPUTACIÓN PROVINCIAL DE LLEIDA",
-      "registeredAt": "2026-12-04",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946867"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
