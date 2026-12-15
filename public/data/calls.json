@@ -4,12 +4,229 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-13T22:14:07.577Z",
+  "fetchedAt": "2026-12-15T02:40:08.196Z",
   "window": {
-    "from": "2026-11-14",
-    "to": "2026-12-13"
+    "from": "2026-11-16",
+    "to": "2026-12-15"
   },
   "items": [
+    {
+      "id": "948467",
+      "title": "SUBVENCIÓN 2026 A JOSEP ARQUÉ ANTONIJUAN - PARTICIPACIÓN EN CAMPEONATOS DE CARCROSS DE 2026",
+      "agency": "LOCAL · MARTORELL · PATRONAT MUNICIPAL DE SERVEI D'ATENCIO A LES PERSONES DE MARTORELL",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948467"
+    },
+    {
+      "id": "948453",
+      "title": "CONVENIO INSTRUMENTAL REGULADOR DE LA CONCESIÓN DIRECTA DE UNA SUBVENCIÓN NOMINATIVA A FAVOR DE CRUZ ROJA ESPAÑOLA PARA EL DESARROLLO DE LOS PROYECTOS DE PROMOCIÓN DEL ÉXITO\nESCOLAR Y DE ALFABETIZACIÓN DE MUJERES MAGREBÍES DURANTE EL EJERCICIO 2026",
+      "agency": "LOCAL · INCA · AYUNTAMIENTO DE INCA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948453"
+    },
+    {
+      "id": "948446",
+      "title": "Acuerdo de 28 de julio de 2026 de la Junta de Gobierno por el que se aprueba la concesión de una subvención nominativa para la realización del diploma de especialización en gestión gerencia local. ",
+      "agency": "LOCAL · DIPUTACIÓN PROV. DE TARRAGONA · DIPUTACIÓN PROVINCIAL DE TARRAGONA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948446"
+    },
+    {
+      "id": "948445",
+      "title": "CONCURSO DE GRUPOS DEL 50º FESTIVAL INTERNACIONAL DE JAZZ DE GETXO",
+      "agency": "LOCAL · GETXO · AYUNTAMIENTO DE GETXO",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948445"
+    },
+    {
+      "id": "948440",
+      "title": "CONVOCATORIA PARA LA CONCESIÓN DE PRESTACIONES ECONÓMICAS A PERSONAS O UNIDADES FAMILIARES EN SITUACIÓN DE EMERGENCIA SOCIAL DE LA ZONA BÁSICA DE ESTELLA (ESTELLA-LIZARRA, MUNIAIN-ABERIN Y MORENTIN) PARA EL AÑO 2027.",
+      "agency": "LOCAL · ESTELLA-LIZARRA · AYUNTAMIENTO DE ESTELLA-LIZARRA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948440"
+    },
+    {
+      "id": "948429",
+      "title": "Convocatoria subvención en régimen de concurrencia competitiva para prestaciones económicas individualizadas correspondientes al ejercicio 2027 del Ayuntamiento de l'Eliana",
+      "agency": "LOCAL · ELIANA, L' · AYUNTAMIENTO DE ELIANA, L'",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948429"
+    },
+    {
+      "id": "948427",
+      "title": "Convocatoria de movilidad internacional Erasmus+ KA131 de corta duración, para estudiantes de doctorado. Curso académico 2026/27 (Código UCLM 1235)",
+      "agency": "OTROS · UNIVERSIDAD DE CASTILLA-LA MANCHA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948427"
+    },
+    {
+      "id": "948422",
+      "title": "ORDEN de 2 de diciembre de 2026 por la  que se establecen las bases reguladoras y la convocatoria de ayudas para el año 2027 destinadas a los familiares de los profesionales del mar fallecidos en el ejercicio de su actividad, (Código de proc. PE113F)",
+      "agency": "AUTONOMICA · GALICIA · CONSELLERÍA DEL MAR",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948422"
+    },
+    {
+      "id": "948417",
+      "title": "CONVOCATÓRIA 2027 AJUTSOC2027 PRESTACIONES SOCIALES DE CARÁCTER ECONÓMICO",
+      "agency": "LOCAL · VILASSAR DE MAR · AYUNTAMIENTO DE VILASSAR DE MAR",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948417"
+    },
+    {
+      "id": "948414",
+      "title": "AYUDA EMERGENCIA SOCIAL PARA SUMINISTRO ELECTRICO",
+      "agency": "LOCAL · COÍN · AYUNTAMIENTO DE COÍN",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948414"
+    },
+    {
+      "id": "948403",
+      "title": "AYUDA EMERGENCIA SOCIAL PARA SUMINISTRO ELECTRICO",
+      "agency": "LOCAL · COÍN · AYUNTAMIENTO DE COÍN",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948403"
+    },
+    {
+      "id": "948392",
+      "title": "ayuda emergencia social para alquiler de vivienda habitual",
+      "agency": "LOCAL · COÍN · AYUNTAMIENTO DE COÍN",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948392"
+    },
+    {
+      "id": "948373",
+      "title": "ayuda emergencia social para ayuda medica",
+      "agency": "LOCAL · COÍN · AYUNTAMIENTO DE COÍN",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948373"
+    },
+    {
+      "id": "948363",
+      "title": "Subvención propietarios de viviendas que las cedan a NASUVINSA para el programa Bolsa de Alquiler 2027",
+      "agency": "AUTONOMICA · COMUNIDAD FORAL DE NAVARRA · DEPARTAMENTO DE VIVIENDA, JUVENTUD Y POLÍTICAS MIGRATORIAS",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948363"
+    },
+    {
+      "id": "948357",
+      "title": "CONVOCATORIA 2027 AYUDAS Y PREMIOS DEL CONCURSO DE CARNAVAL (CARNAVAL27)",
+      "agency": "LOCAL · VILASSAR DE MAR · AYUNTAMIENTO DE VILASSAR DE MAR",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948357"
+    },
+    {
+      "id": "948356",
+      "title": "CONVENIO CON LA PARROQUIA DE LA SANTÍSIMA TRINIDAD DE SANTO DOMINGO DE LA CALZADA PARA LA CONCESIÓN DE UNA SUBVENCIÓN NOMINATIVA DIRECTA PARA LA RESTAURACIÓN DEL RETABLO CATEDRALICIO DEL CRISTO",
+      "agency": "LOCAL · SANTO DOMINGO DE LA CALZADA · AYUNTAMIENTO DE SANTO DOMINGO DE LA CALZADA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948356"
+    },
+    {
+      "id": "948345",
+      "title": "Convocatoria para el otorgamiento de las subvenciones para incentivar la aportación de viviendas a la Bolsa de alquiler Municipal, del año 2025 con cargo del presupuesto 2027 , mediante el procedimiento de concurrencia competitiva y tramitación anticipada",
+      "agency": "LOCAL · GRANOLLERS · AYUNTAMIENTO DE GRANOLLERS",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948345"
+    },
+    {
+      "id": "948344",
+      "title": "Convocatoria para el otorgamiento de Subvenciones al pago del alquiler, del año 2025 con cargo al presupuesto 2027, mediante el procedimiento de concurrencia competitiva y tramitación anticipada",
+      "agency": "LOCAL · GRANOLLERS · AYUNTAMIENTO DE GRANOLLERS",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948344"
+    },
+    {
+      "id": "948342",
+      "title": "Convenio que regula la susbvencion nominativa 2025 entre el Ayuntamiento de Sant Pere de Ribes y la entidad Club Patinatge Ribes",
+      "agency": "LOCAL · SANT PERE DE RIBES · AYUNTAMIENTO DE SANT PERE DE RIBES",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948342"
+    },
+    {
+      "id": "948325",
+      "title": "Premio Josep Gras a trabajos de investigación de bachillerato del ayuntamiento de Sant Llorenç Savall, curso 2026-2027",
+      "agency": "LOCAL · SANT LLORENÇ SAVALL · AYUNTAMIENTO DE SANT LLORENÇ SAVALL",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948325"
+    },
+    {
+      "id": "948323",
+      "title": "Convocatoria de movilidad en el marco del programa Erasmus+ KA131 con fines de estudio durante el curso 2027/2028",
+      "agency": "OTROS · UNIVERSIDAD DE LEÓN",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948323"
+    },
+    {
+      "id": "948317",
+      "title": "Resolución de 11/12/2026: disponibilidad presupuestaria ayudas Acogimiento Familiar 2027             \n",
+      "agency": "AUTONOMICA · CASTILLA-LA MANCHA · DIRECCIÓN GENERAL DE INFANCIA Y FAMILIA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948317"
+    },
+    {
+      "id": "948313",
+      "title": "RESOLUCIÓN DE LA VICERRECTORA DE INVESTIGACIÓN POR LA QUE SE CONVOCA CONCURSO PÚBLICO PARA LA CONTRATACIÓN DE PERSONAL, CON CARÁCTER TEMPORAL (CONTRATO PREDOCTORAL) PARA LA REALIZACIÓN DE PROYECTOS DE INVESTIGACIÓN CIENTÍFICA Y TÉCNICA (DICIEMBRE EXTRA 6)",
+      "agency": "OTROS · UNIVERSIDAD DE OVIEDO",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948313"
+    },
+    {
+      "id": "948312",
+      "title": "Convocatoria derivada de las bases reguladoras de las ayudas a los centros de investigación CERCA de Cataluña para actuaciones de fomento y uso de la lengua catalana en el ámbito de la investigación (CERCA)",
+      "agency": "AUTONOMICA · CATALUÑA · AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948312"
+    },
+    {
+      "id": "948311",
+      "title": "EXP 5004/2026 Subvencions per concurrència competitiva - Convocatòria Campanya Nadal 2026 `Comprar a Badia, té premi`",
+      "agency": "LOCAL · BADIA DEL VALLÈS · AYUNTAMIENTO DE BADIA DEL VALLÈS",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948311"
+    },
+    {
+      "id": "948300",
+      "title": "VII CONCURSO DE FOTOGRAFIA DE MONTAÑA LA PEDRIZA",
+      "agency": "LOCAL · MANZANARES EL REAL · AYUNTAMIENTO DE MANZANARES EL REAL",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948300"
+    },
+    {
+      "id": "948294",
+      "title": "Bases reguladoras de los premios de la carrera popular de San Silvestre que tendrá lugar el próximo 29 de diciembre de 2026",
+      "agency": "LOCAL · XÀTIVA · AYUNTAMIENTO DE XÀTIVA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948294"
+    },
+    {
+      "id": "948293",
+      "title": "Bases de la Campaña Esta Navidad, Comercio de Muro 2026",
+      "agency": "LOCAL · MURO · AYUNTAMIENTO DE MURO",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948293"
+    },
+    {
+      "id": "948292",
+      "title": "Aprobación de las Bases de participación a la 39ª Gran Rua de Carnaval 2027",
+      "agency": "LOCAL · MONTCADA I REIXAC · AYUNTAMIENTO DE MONTCADA I REIXAC",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948292"
+    },
+    {
+      "id": "948289",
+      "title": "Ajut extra obra Santa Maria d`Escales",
+      "agency": "LOCAL · DIPUTACIÓN PROV. DE GIRONA · DIPUTACIÓN PROVINCIAL DE GIRONA",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948289"
+    },
+    {
+      "id": "948285",
+      "title": "X PREMIO ESPIELLO AGORA X L’ARAGONÉS EN EL MARCO DE LA XXIV EDICIÓN DE ESPIELLO, FESTIVAL INTERNACIONAL DE DOCUMENTAL ETNOGRÁFICO DE SOBRARBE",
+      "agency": "LOCAL · COMARCA DE SOBRARBE",
+      "registeredAt": "2026-12-14",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948285"
+    },
     {
       "id": "948275",
       "title": "CONVOCATORIA Y BASES REGULADORAS DE BECAS PARA LA REALIZACIÓN DE ACTIVIDADES SOCIOEDUCATIVAS EN DÍAS NO LECTIVOS DE NAVIDAD, CURSO 2026-2027.",
@@ -142,223 +359,6 @@
       "agency": "LOCAL · DIPUTACIÓN PROV. DE BADAJOZ · DIPUTACIÓN PROVINCIAL DE BADAJOZ",
       "registeredAt": "2026-12-11",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948177"
-    },
-    {
-      "id": "948172",
-      "title": "CONVOCATORIA DE BECAS EN ESPECIE PARA LA INMERSIÓN LINGÜÍSTICA DE ESTUDIANTES DE EDUCACIÓN SECUNDARIA OBLIGATORIA DURANTE EL CURSO ESCOLAR 2027/2028",
-      "agency": "LOCAL · CABILDO INSULAR DE LA PALMA · EXCMO. CABILDO INSULAR DE LA PALMA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948172"
-    },
-    {
-      "id": "948149",
-      "title": "Sessions divulgatives Marató 2026",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE LLEIDA · DIPUTACIÓN PROVINCIAL DE LLEIDA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948149"
-    },
-    {
-      "id": "948148",
-      "title": "DECRETO Nº: 2401/2026 - CONVOCATORIA ÚNICA DE AYUDAS ERASMUS+ NO UNIVERSITARIAS PARA EL CURSO 2025/2026",
-      "agency": "LOCAL · PASO, EL · AYUNTAMIENTO DE PASO, EL",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948148"
-    },
-    {
-      "id": "948143",
-      "title": "HUGO FERNÁNDEZ CAMARASA. SUBVENCIÓN EXTRAORDINARIA CAMPEONATO MUNDIAL IF3 GLASGOW 2026",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE CUENCA · DIPUTACIÓN PROVINCIAL DE CUENCA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948143"
-    },
-    {
-      "id": "948134",
-      "title": "CONVOCATORIA DE AYUDAS AL ALOJAMIENTO EN COLEGIOS MAYORES Y RESIDENCIA UNIVERSITARIA DE LA UNIVERSIDAD DE LA LAGUNA PARA EL CURSO ACADÉMICO 2026/2027.",
-      "agency": "LOCAL · CABILDO INSULAR DE LA PALMA · EXCMO. CABILDO INSULAR DE LA PALMA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948134"
-    },
-    {
-      "id": "948125",
-      "title": "Convocatoria subvencións para impartición de cursos STEP Programa FSE+ Galicia 2021-2027 (código de procedemento TR301Z)",
-      "agency": "AUTONOMICA · GALICIA · CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948125"
-    },
-    {
-      "id": "948113",
-      "title": "Ayudas al estudio para el alumnado ganador de la fase local de la Olimpiada de Historia del Arte de la UV, curso académico 2026-2027",
-      "agency": "OTROS · UNIVERSITAT DE VALÈNCIA (ESTUDI GENERAL)",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948113"
-    },
-    {
-      "id": "948109",
-      "title": "Ayudas a personas con discapacidad o necesidades especiales 2026",
-      "agency": "LOCAL · SAUCEDILLA · AYUNTAMIENTO DE SAUCEDILLA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948109"
-    },
-    {
-      "id": "948107",
-      "title": "Resolcuión de 10/12/2026 sobre crédito presupuestario disponible programas Autonomía Personal 2027",
-      "agency": "AUTONOMICA · CASTILLA-LA MANCHA · DIRECCIÓN GENERAL DE INFANCIA Y FAMILIA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948107"
-    },
-    {
-      "id": "948076",
-      "title": "Convocatoria de becas para estudiantes de estudios oficiales de máster de la Universidad de Murcia para el curso académico 2026-2027.",
-      "agency": "OTROS · UNIVERSIDAD DE MURCIA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948076"
-    },
-    {
-      "id": "948074",
-      "title": "CONCURSO DE DISFRACES DE CARNAVAL 2027",
-      "agency": "LOCAL · BEGUES · AYUNTAMIENTO DE BEGUES",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948074"
-    },
-    {
-      "id": "948071",
-      "title": "Acuerdo 10 de diciembre de 2026 Consejo de Gobierno OD50º concesión de subvención directa excepcional a Mondragón Unibertstitatea SCoop. para la construcción y puesta en funcionamiento de una infraestructura de investigación (Edificio Consonni)",
-      "agency": "LOCAL · DIPUTACIÓN FORAL DE BIZKAIA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948071"
-    },
-    {
-      "id": "948064",
-      "title": "COMISION DE ASISTENCIA SOCIAL DE 03/12/2026",
-      "agency": "LOCAL · CARTAGENA · AYUNTAMIENTO DE CARTAGENA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948064"
-    },
-    {
-      "id": "948063",
-      "title": "Convocatoria de subvenciones municipales para la rehabilitación de viviendas al municipio de Ulldecona. Convocatoria 2026.",
-      "agency": "LOCAL · ULLDECONA · AYUNTAMIENTO DE ULLDECONA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948063"
-    },
-    {
-      "id": "948057",
-      "title": "Resolución de 2 de diciembre de 2026, del Instituto Andaluz de la Mujer, por la que se convocan ayudas económicas, en régimen de concurrencia no competitiva, Línea 2 yudas económicas a víctimas de violencia de género con insuficiencia de recursos",
-      "agency": "AUTONOMICA · ANDALUCÍA · INSTITUTO ANDALUZ DE LA MUJER",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948057"
-    },
-    {
-      "id": "948056",
-      "title": "Resolución de 2 de diciembre de 2026, del Instituto Andaluz de la Mujer, por la que se convocan ayudas económicas, en régimen de concurrencia no competitiva, Línea 1 Ayudas económicas a víctimas de violencia de género, recuperacion psicosocial 2027",
-      "agency": "AUTONOMICA · ANDALUCÍA · INSTITUTO ANDALUZ DE LA MUJER",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948056"
-    },
-    {
-      "id": "948055",
-      "title": "Aportación municipal a la Fundación Gerardo Diego para el patrocinio del premio de investigación literaria Gerardo Diego 2026",
-      "agency": "LOCAL · SANTANDER · AYUNTAMIENTO DE SANTANDER",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948055"
-    },
-    {
-      "id": "948049",
-      "title": "Bases para la concesión de ayudas económicas destinadas al pago de suministros de la vivienda habitual: agua potable y alcantarillado ejercicios 2025 y 2026",
-      "agency": "LOCAL · NUCIA, LA · AYUNTAMIENTO DE NUCIA, LA",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948049"
-    },
-    {
-      "id": "948045",
-      "title": "Ayudas al estudio para alumnado ganador de la fase local de la Olimpiada de Historia de la UV del curso académico 2026-2027",
-      "agency": "OTROS · UNIVERSITAT DE VALÈNCIA (ESTUDI GENERAL)",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948045"
-    },
-    {
-      "id": "948036",
-      "title": "Orden de 1 de diciembre de 2026 por la que se establecen las bases reguladoras del programa de incentivos a las empresas de inserción (EI) y a sus entidades promotoras, y se procede a su convocatoria para el año 2026 (códigos  TR356A Y TR356C)",
-      "agency": "AUTONOMICA · GALICIA · CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948036"
-    },
-    {
-      "id": "948034",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A LA ASOCIACIÓN DE AGUILANDEROS DE BARRANDA.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948034"
-    },
-    {
-      "id": "948033",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A ASOCIACIÓN CULTURAL NTRA. SRA. LA ENCARNACIÓN.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948033"
-    },
-    {
-      "id": "948032",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A RR. CLARISAS MONASTERIO DE SANTA CLARA.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948032"
-    },
-    {
-      "id": "948031",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A ASOCIACIÓN DE LA INDUSTRIA DEL CALZADO Y ALPARGATAS DEL NOROESTE MURCIANO.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948031"
-    },
-    {
-      "id": "948030",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A LA ASOCIACIÓN DE COMERCIANTES DE CARAVACA.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948030"
-    },
-    {
-      "id": "948029",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A LA ASOCIACIÓN COMARCAL PARA LA PROMOCIÓN DE LA HOSTERÍA Y GASTRONOMÍA, ASPROCOMUR.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948029"
-    },
-    {
-      "id": "948028",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A ASOCIACIÓN TEAYUDA.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948028"
-    },
-    {
-      "id": "948027",
-      "title": "SUBVENCIÓN 2026 CONCESIÓN DIRECTA A ASOCIACIÓN DE MUJERES POR LA IGUALDAD EN EL ÁMBITO RURAL DE BARRANDA.",
-      "agency": "LOCAL · CARAVACA DE LA CRUZ · AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948027"
-    },
-    {
-      "id": "948026",
-      "title": "BECAS A MUJERES INVESTIGADORAS ORIGINARIAS DE PAÍSES DE ÁFRICA SUBSAHARIANA PARA FINANCIAR ESTANCIAS DE INVESTIGACIÓN VINCULADAS A LA COOPERACIÓN PARA EL DESARROLLO",
-      "agency": "OTROS · UNIVERSIDAD DE ALICANTE",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948026"
-    },
-    {
-      "id": "948024",
-      "title": "CONVENIO ENTRE EL AYUNTAMIENTO DE GATA DE GORGOS Y MARC MONCHO SIGNES 2026",
-      "agency": "LOCAL · GATA DE GORGOS · AYUNTAMIENTO DE GATA DE GORGOS",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948024"
-    },
-    {
-      "id": "948010",
-      "title": "CONVENIO ENTRE OTEA, HOSTELERÍA Y TURISMO EN ASTURIAS Y EL AYUNTAMIENTO DE OVIEDO PARA EL DESARROLLO DE JORNADAS GASTRONÓMICAS EN LA CIUDAD DE OVIEDO DURANTE EL AÑO 2026",
-      "agency": "LOCAL · OVIEDO · AYUNTAMIENTO DE OVIEDO",
-      "registeredAt": "2026-12-11",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948010"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
