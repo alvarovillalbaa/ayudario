@@ -4,12 +4,61 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-16T17:34:07.840Z",
+  "fetchedAt": "2026-12-17T13:44:23.315Z",
   "window": {
-    "from": "2026-11-17",
-    "to": "2026-12-16"
+    "from": "2026-11-18",
+    "to": "2026-12-17"
   },
   "items": [
+    {
+      "id": "949287",
+      "title": "Bases reguladoras del programa de ayudas económicas para la adquisición de regalos de Navidad 2026.",
+      "agency": "LOCAL · ORTIGUEIRA · AYUNTAMIENTO DE ORTIGUEIRA",
+      "registeredAt": "2026-12-16",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949287"
+    },
+    {
+      "id": "949286",
+      "title": "EXP. 9689/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL X CERTAMEN LITERARIO JUVENIL \"VILLA DE ALMORADÍ\", ANUALIDAD 2026.",
+      "agency": "LOCAL · ALMORADÍ · AYUNTAMIENTO DE ALMORADÍ",
+      "registeredAt": "2026-12-16",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949286"
+    },
+    {
+      "id": "949282",
+      "title": "Orden de Convocatoria Becas Excel. Acad. 26-27. MATRIC. EEAAs.",
+      "agency": "AUTONOMICA · COMUNIDAD DE MADRID · CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+      "registeredAt": "2026-12-16",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949282"
+    },
+    {
+      "id": "949281",
+      "title": "Orden de Convocatoria Becas Excel. Acad. 26-27. MATRIC. Univ.",
+      "agency": "AUTONOMICA · COMUNIDAD DE MADRID · CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+      "registeredAt": "2026-12-16",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949281"
+    },
+    {
+      "id": "949280",
+      "title": "Orden de Convocatoria de Becas de Excel. Acad. 26-27. INICIO. EEAAS.",
+      "agency": "AUTONOMICA · COMUNIDAD DE MADRID · CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+      "registeredAt": "2026-12-16",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949280"
+    },
+    {
+      "id": "949279",
+      "title": "Orden de Convocatoria de Becas de Excel. Acad. 26-27. INICIO. Univ.",
+      "agency": "AUTONOMICA · COMUNIDAD DE MADRID · CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+      "registeredAt": "2026-12-16",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949279"
+    },
+    {
+      "id": "949274",
+      "title": "MUESTRA DE TEATRO DE CENTROS DOCENTES Y AFICIONADOS 2027 DE BENALMÁDENA",
+      "agency": "LOCAL · BENALMÁDENA · AYUNTAMIENTO DE BENALMÁDENA",
+      "registeredAt": "2026-12-16",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949274"
+    },
     {
       "id": "949262",
       "title": "Simulació per predicció qualitat aire, episodis ambientals, exposició a la població i escenaris de futur de plans de millora de la qualitat de l’aire.",
@@ -310,55 +359,6 @@
       "agency": "AUTONOMICA · CANARIAS · CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES",
       "registeredAt": "2026-12-15",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948924"
-    },
-    {
-      "id": "948923",
-      "title": "Orden del Consejero de EFPAFD POR LA QUE SE CONCEDEN SUDIR A ALUMNADO DE ENSEÑANZAS OBLIGATORIA RESIDENTES EN RREE",
-      "agency": "AUTONOMICA · CANARIAS · CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES",
-      "registeredAt": "2026-12-15",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948923"
-    },
-    {
-      "id": "948922",
-      "title": "Orden del Consejero de EFPAFD POR LA QUE SE CONCEDEN SUDIR A ALUMNADO DE ENSEÑANZAS OBLIGATORIA RESIDENTES EN RREE",
-      "agency": "AUTONOMICA · CANARIAS · CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES",
-      "registeredAt": "2026-12-15",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948922"
-    },
-    {
-      "id": "948921",
-      "title": "Manutención Residencias Escolares 1º trimestre curso 26/27",
-      "agency": "AUTONOMICA · CANARIAS · CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES",
-      "registeredAt": "2026-12-15",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948921"
-    },
-    {
-      "id": "948905",
-      "title": "Resolución de 15 de diciembre de 2026, de la Dirección General de Deporte, por la cual se convocan Premios por la clasificación y preparación en Juegos Olímpicos y Paralímpicos, y en Campeonatos del Mundo y de Europa para el año 2027.",
-      "agency": "AUTONOMICA · COMUNITAT VALENCIANA · SECRETARÍA AUTONÓMICA DE POLÍTICA INSTITUCIONAL Y COHESIÓN TERRITORIAL",
-      "registeredAt": "2026-12-15",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948905"
-    },
-    {
-      "id": "948904",
-      "title": "Exp R135-2026-11105 Conveni subvenció Fundació Privada Casal Benèfic Premianenc obres adequació edifici",
-      "agency": "LOCAL · PREMIÀ DE MAR · AYUNTAMIENTO DE PREMIÀ DE MAR",
-      "registeredAt": "2026-12-15",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948904"
-    },
-    {
-      "id": "948876",
-      "title": "Acuerdo de 13 de octubre de 2026 de Junta de Gobierno, por el que se aprueba la concesión de una SN al Ayto.de Pontils para la reparación desmoronadas correspondiente al proyecto C. de protección contra los desprendimientos de Sta. Perpetua de Gaià ",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE TARRAGONA · DIPUTACIÓN PROVINCIAL DE TARRAGONA",
-      "registeredAt": "2026-12-15",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948876"
-    },
-    {
-      "id": "948868",
-      "title": "Convocatoria para la concesión de ayudas destinadas a financiar las actuaciones y tratamientos que permitan erradicar las termitas invasoras en los inmuebles urbanos de Longares, 2026.",
-      "agency": "LOCAL · LONGARES · AYUNTAMIENTO DE LONGARES",
-      "registeredAt": "2026-12-15",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948868"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
