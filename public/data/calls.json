@@ -4,12 +4,26 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-19T12:44:54.411Z",
+  "fetchedAt": "2026-12-20T12:51:00.454Z",
   "window": {
-    "from": "2026-11-20",
-    "to": "2026-12-19"
+    "from": "2026-11-21",
+    "to": "2026-12-20"
   },
   "items": [
+    {
+      "id": "950115",
+      "title": "CONVOCATORIA DE SUBVENCIONES DEL PROGRAMA BONO CONSUMO ORIHUELA 2026",
+      "agency": "LOCAL · ORIHUELA · AYUNTAMIENTO DE ORIHUELA",
+      "registeredAt": "2026-12-19",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950115"
+    },
+    {
+      "id": "950111",
+      "title": "CONVOCATORIA DE SUBVENCIONES DEL AYUNTAMIENTO DE HERRERA DEL DUQUE DESTINADAS A DEPORTISTAS DE ALTO RENDIMIENTO DEL MUNICIPIO.",
+      "agency": "LOCAL · HERRERA DEL DUQUE · AYUNTAMIENTO DE HERRERA DEL DUQUE",
+      "registeredAt": "2026-12-19",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950111"
+    },
     {
       "id": "950105",
       "title": "Decreto de 10/12/26 de la Teniente de Alcaldesa Delegada del Área de Fomento de la Cultura y de Participación Ciudadana del Ayuntamiento de Puerto Real, por el que se convoca el \"Concurso de Disfraces de Cabalgata del Humor Carnaval de Puerto Real 2027\".",
@@ -345,20 +359,6 @@
       "agency": "LOCAL · BEASAIN · AYUNTAMIENTO DE BEASAIN",
       "registeredAt": "2026-12-18",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949710"
-    },
-    {
-      "id": "949702",
-      "title": "Orden de 15 de diciembre de 2026 por la que se aprueban las bases reguladoras para la concesión de la prestación periódica para mujeres que sufren violencia de género y se procede a su convocatoria para el año 2027 (código de procedimiento SI434A).",
-      "agency": "AUTONOMICA · GALICIA · CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD",
-      "registeredAt": "2026-12-18",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949702"
-    },
-    {
-      "id": "949698",
-      "title": "CONVOCATORIA Y BASES DEL “CONCURSO DEL CARTEL ANUNCIADOR DE LA FERIA DE GANADO DE DOLORES 2027 (FEGADO)”",
-      "agency": "LOCAL · DOLORES · AYUNTAMIENTO DE DOLORES",
-      "registeredAt": "2026-12-17",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949698"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
