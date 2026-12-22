@@ -4,12 +4,26 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-21T16:10:57.914Z",
+  "fetchedAt": "2026-12-22T14:36:01.835Z",
   "window": {
-    "from": "2026-11-22",
-    "to": "2026-12-21"
+    "from": "2026-11-23",
+    "to": "2026-12-22"
   },
   "items": [
+    {
+      "id": "950563",
+      "title": "ORDEN FORAL de la diputada foral de Euskera, Cultura y Deporte, de subvención directa a IBON GOITIA CORTINA, en el año 2026",
+      "agency": "LOCAL · DIPUTACIÓN FORAL DE BIZKAIA",
+      "registeredAt": "2026-12-21",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950563"
+    },
+    {
+      "id": "950557",
+      "title": "Convocatoria de las becas de asistencia del Programa \"Contigo 2026-2027\" a cursos del Programa \"Competente\" del Plan Local de Formación del Ayuntamiento de Gijón/Xixón.",
+      "agency": "LOCAL · GIJÓN · AYUNTAMIENTO DE GIJÓN",
+      "registeredAt": "2026-12-21",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950557"
+    },
     {
       "id": "950554",
       "title": "Resolución de 21 de diciembre, por la que se abre la convocatoria anticipada para el año 2027 de ayudas y becas a las personas trabajadoras desempleadas que participan en acciones de formación promovidas por el CFCC  (Ref. BDNS xxxxx).",
@@ -345,20 +359,6 @@
       "agency": "OTROS · UNIVERSIDAD DE SALAMANCA",
       "registeredAt": "2026-12-18",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950061"
-    },
-    {
-      "id": "950021",
-      "title": "2ª CONVOCATORIA DE AYUDAS UMH PARA REALIZAR TFG, TFM, TD Y PRÁCTICAS EN EL ÁMBITO DE LA COOPERACIÓN INTERNACIONAL AL DESARROLLO. CONV.GVA UNICOP 2025-005 (cód. sub. 11-134-4-2026-0113-S. 2ªconv)",
-      "agency": "OTROS · UNIVERSIDAD MIGUEL HERNÁNDEZ DE ELCHE",
-      "registeredAt": "2026-12-18",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950021"
-    },
-    {
-      "id": "950016",
-      "title": "Acuerdo de 17 de diciembre de 2026 de la Junta de Castilla y León, por el que se Autoriza la concesión directa de subvenciones a damnificados por los incendios forestales de 2025 en Carucedo y Oencia en la provincia de León",
-      "agency": "AUTONOMICA · CASTILLA Y LEÓN · VICEPRESIDENCIA SEGUNDA",
-      "registeredAt": "2026-12-18",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950016"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
