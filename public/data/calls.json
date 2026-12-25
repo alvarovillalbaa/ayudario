@@ -4,12 +4,26 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-24T14:20:13.812Z",
+  "fetchedAt": "2026-12-25T14:16:43.551Z",
   "window": {
-    "from": "2026-11-25",
-    "to": "2026-12-24"
+    "from": "2026-11-26",
+    "to": "2026-12-25"
   },
   "items": [
+    {
+      "id": "951828",
+      "title": "Convocatoria de Becas de Educación Especial y Ayudas para alumnado con Necesidades Específicas de Apoyo Educativo para el curso 2026/2027",
+      "agency": "AUTONOMICA · COMUNIDAD FORAL DE NAVARRA · DEPARTAMENTO DE EDUCACION",
+      "registeredAt": "2026-12-24",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951828"
+    },
+    {
+      "id": "951812",
+      "title": "Esport per a tothom, equipament esportiu per a la igualtat a Sédhiou",
+      "agency": "LOCAL · DIPUTACIÓN PROV. DE LLEIDA · DIPUTACIÓN PROVINCIAL DE LLEIDA",
+      "registeredAt": "2026-12-24",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951812"
+    },
     {
       "id": "951782",
       "title": "Convocatoria para el Concurso de Relatos Breves para mujeres \"Joana Raspall\" 2027",
@@ -345,20 +359,6 @@
       "agency": "LOCAL · VILLAFRANCA DE CÓRDOBA · AYUNTAMIENTO DE VILLAFRANCA DE CÓRDOBA",
       "registeredAt": "2026-12-23",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951448"
-    },
-    {
-      "id": "951443",
-      "title": "CONVENIO DE COLABORACIÓN ENTRE EL EXCMO. AYUNTAMIENTO DE VILLAFRANCA DE CÓRDOBA Y LA ASOCIACIÓN DE MUJERES FUENTE AGRIA PARA LA REALIZACIÓN DE DIFERENTES ACTIVIDADES DURANTE EL AÑO 2026",
-      "agency": "LOCAL · VILLAFRANCA DE CÓRDOBA · AYUNTAMIENTO DE VILLAFRANCA DE CÓRDOBA",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951443"
-    },
-    {
-      "id": "951430",
-      "title": "SUBVENCIÓN NOMINATIVA PRESUPUESTO 2026 ASOCIAACIÓN CULTURAL Y DEPORTIVA",
-      "agency": "LOCAL · CABILDO INSULAR DE TENERIFE · CONSORCIO DE PREVENCIÓN, EXTINCIÓN DE INCENDIOS Y SALVAMENTO DE LA ISLA DE TENERIFE",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951430"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
