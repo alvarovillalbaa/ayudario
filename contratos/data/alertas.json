@@ -1,0 +1,252 @@
+{
+  "revision": "2026-12-26",
+  "cobertura": "Selección de expedientes de 2026 del BOE, el Diario Oficial de la Unión Europea y la Comunidad de Madrid. La muestra no permite estimar la frecuencia de irregularidades en España ni comparar administraciones.",
+  "alertas": [
+    {
+      "id": "vivienda-soporte-ti-2601ctrdt002",
+      "titulo": "Soporte informático del Ministerio de Vivienda",
+      "organo": "Ministerio de Vivienda y Agenda Urbana",
+      "expediente": "2601CTRDT002",
+      "lote": null,
+      "nivel": "Estatal",
+      "territorio": "Ámbito nacional",
+      "procedimiento": "Abierto",
+      "senal": "unica",
+      "estado": "Formalizado",
+      "publicado": "2026-12-09",
+      "importe": 723000,
+      "concepto": "Oferta seleccionada · IVA sin especificar en el BOE",
+      "ofertas": 1,
+      "hecho": "El Ministerio recibió una sola oferta en el procedimiento abierto para dar soporte a sus sistemas informáticos. Adjudicó el contrato el 3 de noviembre de 2026.",
+      "contexto": "Con una sola propuesta, el Ministerio no pudo comparar precios entre licitadores. La especialización del servicio podría limitar la participación. El anuncio no explica por qué otras empresas no presentaron oferta.",
+      "pendiente": "Contrastar los requisitos de solvencia y los 25 meses de duración con contratos de soporte similares. Revisar las consultas de las empresas sobre los pliegos y las respuestas del Ministerio.",
+      "fuentes": [
+        {
+          "nombre": "BOE-B-2026-40324 · Formalización",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40324",
+          "localizador": "9 de diciembre de 2026 · Apartados 5, 7, 10, 11.1 y 13.1"
+        },
+        {
+          "nombre": "BOE-B-2026-26036 · Licitación",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-26036",
+          "localizador": "4 de agosto de 2026 · Apartados 10, 11.4, 11.5 y 19"
+        }
+      ],
+      "revisado": "2026-12-26"
+    },
+    {
+      "id": "taibilla-lineas-alta-tension-o-10-25-02",
+      "titulo": "Protección de aves en las líneas de alta tensión del Taibilla",
+      "organo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+      "expediente": "O-10/25-02",
+      "lote": null,
+      "nivel": "Estatal",
+      "territorio": "Región de Murcia",
+      "procedimiento": "Abierto",
+      "senal": "plazo",
+      "estado": "Formalizado",
+      "publicado": "2026-11-05",
+      "importe": 407342.26,
+      "concepto": "Oferta seleccionada · IVA sin especificar en el BOE",
+      "ofertas": 6,
+      "hecho": "El 10 de junio de 2026, el BOE publicó un cambio de clasificación empresarial de I3-3 a I5-3 y trasladó el cierre del 18 de mayo al 22 de junio. La Mancomunidad recibió seis ofertas y adjudicó las obras el 28 de septiembre.",
+      "contexto": "La corrección se publicó en el BOE después del cierre inicial. El cambio pudo subsanar un error y dar tiempo a nuevas empresas. El perfil de contratante pudo comunicarlo antes. El BOE sitúa las obras principalmente en Murcia y el proyecto incluye también la Comunitat Valenciana.",
+      "pendiente": "Comprobar cuándo se publicaron los pliegos corregidos en el perfil de contratante, cómo se avisó a las empresas y si pudieron actualizar las ofertas presentadas con la clasificación anterior.",
+      "fuentes": [
+        {
+          "nombre": "BOE-B-2026-19481 · Corrección",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-19481",
+          "localizador": "10 de junio de 2026 · Página 30826, apartados corregidos 11.3.8 y 19"
+        },
+        {
+          "nombre": "BOE-B-2026-11841 · Licitación inicial",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-11841",
+          "localizador": "17 de abril de 2026 · Apartados 2, 6, 7, 11.3.8 y 19"
+        },
+        {
+          "nombre": "BOE-B-2026-36148 · Formalización",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-36148",
+          "localizador": "5 de noviembre de 2026 · Apartados 2.1, 5, 6, 7, 10, 11.1 y 13.1"
+        }
+      ],
+      "revisado": "2026-12-26"
+    },
+    {
+      "id": "bomberos-madrid-mantenimiento-vehiculos",
+      "titulo": "Mantenimiento de los vehículos de Bomberos de Madrid",
+      "organo": "Ayuntamiento de Madrid",
+      "expediente": "300/2026/00577",
+      "lote": null,
+      "nivel": "Local",
+      "territorio": "Comunidad de Madrid",
+      "procedimiento": "Abierto",
+      "senal": "anulacion",
+      "estado": "Pliegos anulados",
+      "publicado": "2026-09-24",
+      "importe": 2655867.79,
+      "concepto": "Valor estimado de los tres lotes sin IVA",
+      "ofertas": 0,
+      "hecho": "La licitación no recibió ofertas. El Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid anuló los pliegos porque no precisaban qué reparaciones exigían autorización del fabricante o un taller reconocido.",
+      "contexto": "Algunas reparaciones pueden requerir medios especializados. El tribunal pidió concretar en qué casos se exigían y cómo debía acreditarse la colaboración con los talleres.",
+      "pendiente": "Buscar los nuevos pliegos y comprobar si detallan los trabajos afectados, los plazos de acreditación y el número de ofertas recibidas por lote en una nueva convocatoria.",
+      "fuentes": [
+        {
+          "nombre": "Tribunal de Contratación de Madrid · Resolución 488/2026",
+          "url": "https://www.comunidad.madrid/tacp/resolucion/4882026",
+          "localizador": "Recurso 455/2026. PDF, págs. 1–2 (procedimiento, importe y ofertas) y 8–10 (motivos y acuerdo)."
+        }
+      ],
+      "revisado": "2026-12-26"
+    },
+    {
+      "id": "madrid-simuladores-ies-principe-felipe",
+      "titulo": "Simuladores ferroviarios para el IES Príncipe Felipe",
+      "organo": "Consejería de Educación, Ciencia y Universidades de la Comunidad de Madrid",
+      "expediente": "A/SUM-034091/2025",
+      "lote": "2",
+      "nivel": "Autonómico",
+      "territorio": "Comunidad de Madrid",
+      "procedimiento": "Abierto simplificado",
+      "senal": "desierto",
+      "estado": "Lote desierto",
+      "publicado": "2026-05-06",
+      "importe": 85200,
+      "concepto": "Presupuesto del lote sin IVA",
+      "ofertas": 0,
+      "hecho": "La Consejería declaró desierto el lote de cuatro simuladores para el aula de formación profesional. No se presentó ninguna oferta dentro del plazo. El primer lote, que cubría otros equipos, sí se formalizó.",
+      "contexto": "La falta de ofertas puede estar relacionada con la disponibilidad de equipos especializados o con el plazo de suministro de un mes. La orden no establece la causa.",
+      "pendiente": "Comprobar si se convocó de nuevo el suministro y comparar el presupuesto, las especificaciones de los simuladores y el plazo de entrega.",
+      "fuentes": [
+        {
+          "nombre": "Consejería de Educación · Orden 1794/2026",
+          "url": "https://contratos-publicos.comunidad.madrid/medias/1-ordendesiertolote2senalferrovfdocpdf/download",
+          "localizador": "Pág. 1, acuerdo de la mesa del 23 de diciembre de 2025 y declaración de desierto del lote 2."
+        },
+        {
+          "nombre": "Memoria justificativa del suministro",
+          "url": "https://contratos-publicos.comunidad.madrid/medias/memoriaunificadacpdf/download",
+          "localizador": "Págs. 2–3, cuatro simuladores, plazo de suministro y presupuesto por lote antes de IVA."
+        },
+        {
+          "nombre": "Portal de Contratación de la Comunidad de Madrid",
+          "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-suministro-equipamiento-uso-didactico-imparticion-curso-especializacion",
+          "localizador": "Expediente C11604, resultados por lote y publicación de la orden el 6 de mayo de 2026."
+        }
+      ],
+      "revisado": "2026-12-26"
+    },
+    {
+      "id": "metro-madrid-riesgos-psicosociales",
+      "titulo": "Evaluación de riesgos psicosociales en Metro de Madrid",
+      "organo": "Metro de Madrid, S.A.",
+      "expediente": "6012600069",
+      "lote": null,
+      "nivel": "Autonómico",
+      "territorio": "Comunidad de Madrid",
+      "procedimiento": "Abierto",
+      "senal": "anulacion",
+      "estado": "Pliegos anulados y desistimiento",
+      "publicado": "2026-04-30",
+      "importe": 140000,
+      "concepto": "Valor estimado sin IVA",
+      "ofertas": null,
+      "hecho": "El tribunal anuló los pliegos porque exigían una metodología concreta sin admitir alternativas equivalentes y puntuaban la formación en ese mismo método sin justificar su peso. Metro publicó el desistimiento el 20 de mayo.",
+      "contexto": "La resolución recoge ocho licitadores, mientras que la ficha del desistimiento indica cero ofertas. Para evitar confundir participantes con ofertas computadas al cierre, dejamos el recuento sin determinar.",
+      "pendiente": "Contrastar el acta de presentación con el registro del desistimiento y revisar si una nueva licitación admite métodos equivalentes.",
+      "fuentes": [
+        {
+          "nombre": "Tribunal de Contratación de Madrid · Resolución 202/2026",
+          "url": "https://www.comunidad.madrid/tacp/resolucion/2022026",
+          "localizador": "Recurso 137/2026. PDF, págs. 1–2 (ocho licitadores) y 16–17 (criterio de valoración y nulidad)."
+        },
+        {
+          "nombre": "Portal de Contratación de la Comunidad de Madrid",
+          "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-soporte-tecnico-desarrollo-evaluacion-riesgos-psicosociales-plantilla",
+          "localizador": "Datos del expediente C12454 y resultados de la licitación. Desistimiento publicado el 20 de mayo de 2026."
+        }
+      ],
+      "revisado": "2026-12-26"
+    },
+    {
+      "id": "palma-carpinteria-2025-058-s-lote-2",
+      "titulo": "Material de carpintería para las brigadas de Palma",
+      "organo": "Junta de Gobierno del Ayuntamiento de Palma de Mallorca",
+      "expediente": "2025-058-S",
+      "lote": "2",
+      "nivel": "Local",
+      "territorio": "Illes Balears",
+      "procedimiento": "Abierto",
+      "senal": "desierto",
+      "estado": "Lote cerrado sin adjudicación",
+      "publicado": "2026-02-16",
+      "importe": 96000,
+      "concepto": "Valor estimado del lote sin IVA",
+      "ofertas": 1,
+      "hecho": "El Ayuntamiento recibió una oferta para el lote de maderas y herrajes. El anuncio da por cerrado ese lote sin adjudicarlo y agrupa dos posibles motivos, la retirada de la oferta o su inadmisión.",
+      "contexto": "El anuncio no precisa cuál de esos motivos se produjo. Los 96.000 euros son una estimación del lote y no representan un pago.",
+      "pendiente": "Consultar el acta de la mesa para identificar el motivo concreto y comprobar si el Ayuntamiento volvió a licitar el suministro con otras condiciones.",
+      "fuentes": [
+        {
+          "nombre": "TED · Anuncio de resultados 109320-2026",
+          "url": "https://ted.europa.eu/es/notice/109320-2026/pdfs",
+          "localizador": "Págs. 1–3, apartados 2.1, 5.1.5, 6.1 y 6.1.4 (LOT-0002)."
+        }
+      ],
+      "revisado": "2026-12-26"
+    },
+    {
+      "id": "torrox-puente-3389-2025-lote-2",
+      "titulo": "Puente de madera sobre el río de Torrox",
+      "organo": "Alcaldía del Ayuntamiento de Torrox",
+      "expediente": "3389/2025",
+      "lote": "2",
+      "nivel": "Local",
+      "territorio": "Andalucía",
+      "procedimiento": "Abierto",
+      "senal": "unica",
+      "estado": "Formalizado",
+      "publicado": "2026-01-19",
+      "importe": 1173000,
+      "concepto": "Adjudicación del lote · IVA sin especificar en el apartado 6",
+      "ofertas": 1,
+      "hecho": "El lote del puente de madera recibió una sola oferta. El Ayuntamiento formalizó el contrato el 19 de diciembre de 2025 por 1.173.000 euros.",
+      "contexto": "La necesidad de suministrar una estructura especializada puede reducir el número de proveedores disponibles. El dato de participación corresponde solo al lote 2 de la senda litoral.",
+      "pendiente": "Contrastar los plazos de ejecución y las garantías exigidas con los de otros puentes de madera de dimensiones y condiciones de instalación similares.",
+      "fuentes": [
+        {
+          "nombre": "TED · Anuncio de resultados 37909-2026",
+          "url": "https://ted.europa.eu/es/notice/37909-2026/pdfs",
+          "localizador": "Págs. 1–3, apartados 2.1, 5.1, 5.1.10, 6.1.2 y 6.1.4 (LOT-0002)."
+        }
+      ],
+      "revisado": "2026-12-26"
+    },
+    {
+      "id": "ayamonte-alumbrado-19694-2025",
+      "titulo": "Alumbrado de las fiestas de Ayamonte",
+      "organo": "Alcaldía del Ayuntamiento de Ayamonte",
+      "expediente": "19694/2025",
+      "lote": null,
+      "nivel": "Local",
+      "territorio": "Andalucía",
+      "procedimiento": "Abierto",
+      "senal": "unica",
+      "estado": "Formalizado",
+      "publicado": "2026-01-12",
+      "importe": 381378.52,
+      "concepto": "Adjudicación · IVA sin especificar en el apartado 6",
+      "ofertas": 1,
+      "hecho": "El Ayuntamiento recibió una oferta para instalar, mantener y retirar el alumbrado festivo. El contrato se formalizó el 11 de diciembre de 2025 por 381.378,52 euros.",
+      "contexto": "El anuncio recoge cuatro criterios de calidad. Uno asigna 40 de los 100 puntos a la instalación de una figura tridimensional concreta. La puntuación por sí sola no explica por qué se presentó una única oferta.",
+      "pendiente": "Leer el pliego técnico para comprobar si se admitían diseños equivalentes y comparar la participación con la de anteriores campañas de alumbrado del municipio.",
+      "fuentes": [
+        {
+          "nombre": "TED · Anuncio de resultados 16061-2026",
+          "url": "https://ted.europa.eu/es/notice/16061-2026/pdfs",
+          "localizador": "Págs. 1–4, apartados 2.1, 5.1.10, 6.1.2 y 6.1.4 (LOT-0000)."
+        }
+      ],
+      "revisado": "2026-12-26"
+    }
+  ]
+}

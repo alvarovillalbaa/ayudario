@@ -6,6 +6,8 @@
   "description": "Ayudas públicas en España, con fuentes oficiales y un plan personal autogestionado.",
   "engines": { "node": ">=22" },
   "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "preview": "node scripts/serve.mjs --dist",
     "start": "node scripts/serve.mjs",
     "test": "node --test tests/unit/*.test.mjs tests/integration/*.test.mjs",
     "check": "node scripts/check.mjs",
