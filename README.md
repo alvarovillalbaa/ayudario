@@ -4,11 +4,19 @@
 > **Project family:** [Web & Creative Apps](https://github.com/alvarovillalbaa#web-and-creative-apps) · **Area:** Public services
 <!-- project-family:end -->
 
-Ayudas públicas en España, con fuentes oficiales y un plan que gestionas tú.
+Ayudas públicas y [alertas de contratación en España](https://ayudario-xi.vercel.app/contratos/), con fuentes oficiales.
 
 Proyecto nacido del [brief España ayudas](https://app.notion.com/p/40da1ee8bd0680638e87f69899520d19): una experiencia de descubrimiento y preparación inspirada en Wizbii Money, autogestionable. [Abrir Ayudario](https://ayudario-xi.vercel.app). Primera versión publicada, con actualización oficial real y comprobación del catálogo en la interfaz alojada.
 
-## Qué hace
+## Contratos públicos
+
+[Consultar alertas](https://ayudario-xi.vercel.app/contratos/) · [Metodología](https://ayudario-xi.vercel.app/contratos/metodologia/) · [Prompt semanal para Codex](docs/revision-semanal-contratos.md)
+
+La sección `/contratos/` se genera con Next.js a partir de [un registro JSON](contratos/data/alertas.json). Cada expediente o lote enlaza sus fuentes originales y separa hechos, contexto y preguntas pendientes. La selección es manual y parcial. No hay base de datos, servicios de IA en ejecución ni tareas programadas para contratos.
+
+Para actualizarla, pide a Codex que ejecute el prompt una vez, revisa las fuentes del cambio propuesto y aplica solo las fichas verificadas. Conserva los identificadores de las fichas existentes. Valida el registro y comprueba la vista previa antes de fusionar en `main`. El despliegue de Vercel publica también una [copia descargable](https://ayudario-xi.vercel.app/contratos/alertas.json).
+
+## Ayudas y plan personal
 
 - Busca y filtra 16 guías de programas oficiales. Un perfil opcional ordena por relevancia y explica cada señal; mantiene visibles los requisitos pendientes.
 - Añade una ayuda desde la parte superior derecha de su ficha. Cada plan tiene requisitos por revisar, documentos por preparar, barra de avance, siguiente punto pendiente, notas y recordatorios descargables para el calendario.
@@ -34,7 +42,7 @@ Descarga una copia actualizada antes de cambiar de dispositivo.
 
 ## Desarrollo
 
-Node 22 o posterior; sin dependencias de aplicación ni compilación:
+Con Node 22 o posterior puedes probar la sección de ayudas y ejecutar los tests sin instalar dependencias.
 
 ```sh
 npm start
@@ -44,7 +52,17 @@ npm run check
 
 El servidor de desarrollo escucha solo en `127.0.0.1:4173`. En el Mac de esta sesión, Storage Guard impide instalar, iniciar servidores/navegadores o compilar: las pruebas ligeras de dominio se ejecutan sin instalación y Chromium se comprueba en CI desechable. Consulta [AGENTS.md](AGENTS.md).
 
-La aplicación estática vive en `public/`; los módulos de perfil y plan son reutilizados por las pruebas. [El contrato](docs/spec.md), [la procedencia de las guías](docs/catalogue.md) y [la importación BDNS](docs/bdns.md) explican límites y actualización. Vercel publica `public/` sin claves ni base de datos.
+La aplicación estática vive en `public/`; los módulos de perfil y plan son reutilizados por las pruebas. [El contrato](docs/spec.md), [la procedencia de las guías](docs/catalogue.md) y [la importación BDNS](docs/bdns.md) explican límites y actualización. Las dependencias de Next.js permanecen aisladas en `contratos/`.
+
+Para previsualizar el sitio completo en un entorno con espacio suficiente, ejecuta desde la raíz del repositorio
+
+```sh
+npm ci --prefix contratos --no-fund --no-audit --ignore-scripts
+npm run build
+npm run preview
+```
+
+La compilación valida las fichas, copia las ayudas sin transformar y añade la exportación estática de Next.js en `dist/contratos/`. Vercel sirve `dist/` sin claves ni servidor de aplicación. La vista previa se abre en [localhost](http://127.0.0.1:4173/contratos/).
 
 ## Comprobaciones
 

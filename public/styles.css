@@ -9,3 +9,8 @@
 @media(max-width:510px){.guide-dialog-toolbar{top:-36px;gap:8px}.guide-dialog-toolbar .button{font-size:11px;padding-inline:14px}.preparation-summary{padding:14px}.preparation-summary p{font-size:11px}}
 
 @media(max-width:360px){.hero-art{width:100%;overflow:clip}.site-header{height:auto;min-height:80px;flex-wrap:wrap;justify-content:center;gap:12px;padding-block:16px}.main-nav{justify-content:center;flex-wrap:wrap}}
+.main-nav a.nav-button{text-decoration:none}
+.main-nav a.nav-button:hover{background:var(--soft);color:var(--ink)}
+@media(max-width:600px){.site-header{height:auto;min-height:80px;flex-wrap:wrap;justify-content:center;gap:12px;padding-block:16px}.main-nav{justify-content:center;flex-wrap:wrap}}
+@media(max-width:360px){.nav-button{padding-inline:6px}}
+@media(max-width:395px){.hero{grid-template-columns:minmax(0,1fr)}.hero-art{width:100%;overflow:clip}}

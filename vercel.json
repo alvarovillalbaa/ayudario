@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "",
-  "installCommand": "",
-  "outputDirectory": "public",
+  "buildCommand": "npm run build",
+  "installCommand": "npm ci --prefix contratos --no-fund --no-audit --ignore-scripts",
+  "outputDirectory": "dist",
   "headers": [
     {
       "source": "/(.*)",

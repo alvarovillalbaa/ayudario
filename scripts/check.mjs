@@ -7,7 +7,7 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const files = [];
 async function walk(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
-    if ([".git", "node_modules", ".vercel", "tmp"].includes(entry.name)) continue;
+    if ([".git", "node_modules", ".vercel", "tmp", ".next", "out", "dist"].includes(entry.name)) continue;
     const target = path.join(directory, entry.name);
     if (entry.isDirectory()) await walk(target);
     else if (entry.isFile()) files.push(target);
