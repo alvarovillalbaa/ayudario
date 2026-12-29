@@ -73,3 +73,5 @@ La [comprobación alojada B05](docs/results/2026/11-07/hosted-catalogue.md) veri
 ## Datos y licencia
 
 Código MIT. Las fuentes públicas y sus condiciones de reutilización conservan su atribución y fechas; la licencia del código no cambia las condiciones de los datos oficiales. Las guías son resúmenes propios, sin copiar el catálogo ni el diseño de Wizbii. No hay relación de patrocinio con WIZBII, BDNS ni las administraciones citadas.
+
+[Referencias](REFERENCES.md) · [Fuentes](SOURCES.md) · [Verificación pendiente](GAPS.md)
