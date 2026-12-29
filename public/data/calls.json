@@ -4,18 +4,74 @@
     "name": "SNPSAP / BDNS — Intervención General de la Administración del Estado",
     "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias"
   },
-  "fetchedAt": "2026-12-28T17:13:57.142Z",
+  "fetchedAt": "2026-12-29T15:26:09.716Z",
   "window": {
-    "from": "2026-11-29",
-    "to": "2026-12-28"
+    "from": "2026-11-30",
+    "to": "2026-12-29"
   },
   "items": [
+    {
+      "id": "952367",
+      "title": "Resolución Dirección SCE concesión/denegación becas/ayudas alum. Desemp. Cursos ocupados prog. 2025. Fichero 15",
+      "agency": "AUTONOMICA · CANARIAS · SERVICIO CANARIO DE EMPLEO",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952367"
+    },
+    {
+      "id": "952321",
+      "title": "XXI Concurso del desfile de los Carnavales 2027",
+      "agency": "LOCAL · MURO DE ALCOY · AYUNTAMIENTO DE MURO DE ALCOY",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952321"
+    },
+    {
+      "id": "952317",
+      "title": "Acuerdo de 23 de diciembre de 2026 de la Junta de Castilla y León por el que se autoriza la concesión directa de subvenciones a personas damnificadas por las inundaciones acaecidas en varios términos municipales de AV, BU, LE, SG, VA Y ZA",
+      "agency": "AUTONOMICA · CASTILLA Y LEÓN · VICEPRESIDENCIA SEGUNDA",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952317"
+    },
     {
       "id": "952308",
       "title": "Resolución de ayuda directa gastos incurridos por tratamiento médico menor acogido",
       "agency": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE DERECHOS SOCIALES Y BIENESTAR",
       "registeredAt": "2026-12-28",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952308"
+    },
+    {
+      "id": "952307",
+      "title": "Subvenciones en régimen de concurrencia competitiva , para restauración y conservación de bienes de interés patrimonial existentes en brañas del Principado de Asturias, para el año 2027",
+      "agency": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952307"
+    },
+    {
+      "id": "952306",
+      "title": "Subvenciones en régimen de concurrencia competitiva, para la restauración y conservación de llagares tradicionales con interés etnográfico ubicados en el Principado de Asturias, para el 2027",
+      "agency": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952306"
+    },
+    {
+      "id": "952305",
+      "title": "Subvenciones , en régimen de concurrencia competitiva , para restauración de elementos que forman parte del Patrimonio Cultural de Asturias para particulares e instituciones sin fines de lucro radicados en el Principado de Asturias, para el año 2027",
+      "agency": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952305"
+    },
+    {
+      "id": "952304",
+      "title": "Subvenciones en régimen de concurrencia competitiva para apoyo en la financiación de proyectos y actuaciones arqueológicas sobre bienes del Patrimonio Cultural de Asturias, para el año 2027",
+      "agency": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952304"
+    },
+    {
+      "id": "952303",
+      "title": "Subvenciones en régimen de concurrencia competitiva, para la difusión, estudio y fomento del valor del Patrimonio Cultural de Asturias, para el año 2027",
+      "agency": "AUTONOMICA · PRINCIPADO DE ASTURIAS · CONSEJERÍA DE CULTURA, POLÍTICA LINGÜÍSTICA Y TURISMO",
+      "registeredAt": "2026-12-28",
+      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/952303"
     },
     {
       "id": "952294",
@@ -303,62 +359,6 @@
       "agency": "LOCAL · DIPUTACIÓN PROV. DE CÁDIZ · DIPUTACIÓN PROVINCIAL DE CÁDIZ",
       "registeredAt": "2026-12-23",
       "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951680"
-    },
-    {
-      "id": "951678",
-      "title": "SUBV NOM FEDERACIÓN ANDALUZA DE BALONCESTO - VARIAS ACTIVIDADES DEPORTIVAS 2026",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE CÁDIZ · DIPUTACIÓN PROVINCIAL DE CÁDIZ",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951678"
-    },
-    {
-      "id": "951677",
-      "title": "SUVB NOMINATIVA - FEDERACIÓN ANDALUZA BALONMANO - VARIAS ACTIV DEPORTIVAS 2026",
-      "agency": "LOCAL · DIPUTACIÓN PROV. DE CÁDIZ · DIPUTACIÓN PROVINCIAL DE CÁDIZ",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951677"
-    },
-    {
-      "id": "951675",
-      "title": "Convenio de colaboración entre el Ayuntamiento de O Grove y la Asociación de Empresarios Grovenses de Bens e Servizos para la gestión de los \"BONOS MERCANOGROVE\"",
-      "agency": "LOCAL · GROVE, O · AYUNTAMIENTO DE GROVE, O",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951675"
-    },
-    {
-      "id": "951665",
-      "title": "AYUDA DE EMERGENCIA SOCIAL, AYUDA A TERCERA EDAD Y AYUDA INDIVIDUALES A PERSONAS CON DISCPACIDAD AÑO 2025",
-      "agency": "LOCAL · BREÑA ALTA · AYUNTAMIENTO DE BREÑA ALTA",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951665"
-    },
-    {
-      "id": "951647",
-      "title": "Subvenciones y premios al concurso de carrozas",
-      "agency": "LOCAL · CÀLIG · AYUNTAMIENTO DE CÀLIG",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951647"
-    },
-    {
-      "id": "951646",
-      "title": "RESOLUCIÓN AL RECTOR DE LA UNIVERSIDAD DE OVIEDO, POR LA QUE SE\nAPRUEBA LA CONVOCATORIA PUBLICA PARA LA CONTRATACIÓN DE PERSONAL\nINVESTIGADOR Y TÉCNICO EN EL MARCO DEL PROGRAMA INVESTIGO ASTURIAS\n2026",
-      "agency": "OTROS · UNIVERSIDAD DE OVIEDO",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951646"
-    },
-    {
-      "id": "951637",
-      "title": "Ayudas 2027 en materia de acogimiento familiar en Extremadura, por Resolución de 3 de diciembre de 2026",
-      "agency": "AUTONOMICA · EXTREMADURA · DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951637"
-    },
-    {
-      "id": "951636",
-      "title": "Ayudas 2027 para sufragar gastos extraordinarios, justificados posteriormente, derivados del acogimiento familiar de menores del Sistema de Protección de Extremadura, por Res. de 3 de diciembre de 2026",
-      "agency": "AUTONOMICA · EXTREMADURA · DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA",
-      "registeredAt": "2026-12-23",
-      "sourceUrl": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/951636"
     }
   ],
   "warning": "Selección limitada a 50 convocatorias registradas en los últimos 30 días para personas físicas sin actividad económica. No es un catálogo completo: una convocatoria reciente no implica plazo abierto ni elegibilidad personal.\nLa reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
